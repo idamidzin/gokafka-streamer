@@ -12,7 +12,6 @@ This project demonstrates how to build scalable, event-driven microservices in G
 - ✅ Centralized logging
 - ✅ Graceful shutdown
 - ✅ Docker Compose for local development
-- ✅ Ready for monitoring (Prometheus / Grafana)
 
 ---
 
